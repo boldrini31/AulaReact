@@ -1,0 +1,90 @@
+
+.signup-container {
+  height: 100vh;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 60px;
+}
+
+
+.signup-form {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 30px;
+  width: 400px;
+  color: white;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+
+.signup-form h2 {
+  margin-bottom: 10px;
+}
+
+.signin-text {
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.signup-form label {
+  display: block;
+  margin: 10px 0 4px;
+  font-size: 0.9rem;
+}
+
+.signup-form input,
+.signup-form select {
+  width: 80%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.name-fields {
+  display: flex;
+  gap: 10px;
+}
+
+.name-fields div {
+  flex: 1;
+}
+
+.dob-fields {
+  display: flex;
+  gap: 10px;
+}
+
+.dob-fields input,
+.dob-fields select {
+  flex: 1;
+}
+
+
+.terms {
+  font-size: 0.8rem;
+  margin: 10px 0;
+}
+
+.terms a {
+  color: #add8ff;
+  text-decoration: underline;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: #2563eb;
+}
